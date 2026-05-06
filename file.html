@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Examentraining Algemene Economie - HAVO 5</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- NAVIGATIE -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <i class="fas fa-chart-line"></i>
+                    <span>EconExam</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#programma">Programma</a></li>
+                    <li><a href="#oefenen">Oefenen</a></li>
+                    <li><a href="#tips">Tips</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Examentraining Algemene Economie</h1>
+            <p>Alles wat je nodig hebt om je HAVO 5 examen te halen</p>
+            <a href="#programma" class="btn btn-primary">Start Training</a>
+        </div>
+        <div class="hero-stats">
+            <div class="stat">
+                <h3>8 Thema's</h3>
+                <p>Volledig curriculum</p>
+            </div>
+            <div class="stat">
+                <h3>50+ Oefeningen</h3>
+                <p>Met uitwerkingen</p>
+            </div>
+            <div class="stat">
+                <h3>6 Weken</h3>
+                <p>Trainingsschema</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- TRAININGSPROGRAMMA -->
+    <section id="programma" class="programma">
+        <div class="container">
+            <h2>6-Weken Trainingsschema</h2>
+            <p class="section-subtitle">Een gestructureerde aanpak naar examenucces</p>
+
+            <div class="timeline">
+                <!-- WEEK 1-2 -->
+                <div class="week-card">
+                    <div class="week-header">
+                        <h3><span class="week-badge">Week 1-2</span> Fundamenten Herhalen</h3>
+                    </div>
+                    <div class="week-content">
+                        <div class="thema">
+                            <h4><i class="fas fa-chart-bar"></i> Thema 1: Vraag en Aanbod</h4>
+                            <ul>
+                                <li>Vraaglijn & aanbodlijn</li>
+                                <li>Evenwichtsprijs & -hoeveelheid</li>
+                                <li>Verschuivingen vs. bewegingen</li>
+                            </ul>
+                            <button class="btn-collapse" onclick="toggleOefening(this)">Oefeningen Tonen</button>
+                            <div class="oefeningen hidden">
+                                <div class="oefening">
+                                    <h5>Oefening 1.1</h5>
+                                    <p><strong>Vraag:</strong> Schets een vraag- en aanbodgrafiek. Wat gebeurt er als consumenteninkomen stijgt?</p>
+                                    <details>
+                                        <summary>Antwoord Bekijken</summary>
+                                        <p>De vraaglijn verschuift naar rechts (meer vraag bij dezelfde prijs), omdat consumenten meer kunnen kopen. Dit leidt tot een hogere evenwichtsprijs en -hoeveelheid.</p>
+                                    </details>
+                                </div>
+                                <div class="oefening">
+                                    <h5>Oefening 1.2</h5>
+                                    <p><strong>Vraag:</strong> P = 20 - 0,5Q (vraag) en P = 5 + Q (aanbod). Bereken evenwichtsprijs en -hoeveelheid.</p>
+                                    <details>
+                                        <summary>Antwoord Bekijken</summary>
+                                        <p>
+                                            20 - 0,5Q = 5 + Q<br>
+                                            15 = 1,5Q<br>
+                                            Q = 10<br>
+                                            P = 5 + 10 = €15
+                                        </p>
+                                    </details>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="thema">
+                            <h4><i class="fas fa-arrows-alt-h"></i> Thema 2: Elasticiteit</h4>
+                            <ul>
+                                <li>Prijselasticiteit</li>
+                                <li>Inkomenselasticiteit</li>
+                                <li>Kruiselingse elasticiteit</li>
+                            </ul>
+                            <button class="btn-collapse" onclick="toggleOefening(this)">Oefeningen Tonen</button>
+                            <div class="oefeningen hidden">
+                                <div class="oefening">
+                                    <h5>Oefening 2.1</h5>
+                                    <p><strong>Vraag:</strong> Prijs stijgt van €10 naar €12, vraag daalt van 1000 naar 900 stuks. Bereken prijselasticiteit.</p>
+                                    <details>
+                                        <summary>Antwoord Bekijken</summary>
+                                        <p>
+                                            % Δ Hoeveelheid = (900-1000)/1000 × 100% = -10%<br>
+                                            % Δ Prijs = (12-10)/10 × 100% = 20%<br>
+                                            Ep = -10% / 20% = -0,5 (inelastisch)
+                                        </p>
+                                    </details>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- WEEK 2-3 -->
+                <div class="week-card">
+                    <div class="week-header">
+                        <h3><span class="week-badge">Week 2-3</span> Producent & Consument</h3>
+                    </div>
+                    <div class="week-content">
+                        <div class="thema">
+                            <h4><i class="fas fa-industry"></i> Thema 3: Bedrijfseconomie</h4>
+                            <ul>
+                                <li>TO, TK en Winst</li>
+                                <li>Break-even point</li>
+                                <li>Marginale kosten en baten</li>
+                            </ul>
+                            <button class="btn-collapse" onclick="toggleOefening(this)">Oefeningen Tonen</button>
+                            <div class="oefeningen hidden">
+                                <div class="oefening calculator-oefening">
+                                    <h5>Oefening 3.1 - Break-even Calculator</h5>
+                                    <div class="calc-input">
+                                        <label>Vaste kosten (€): <input type="number" id="vk" value="5000"></label>
+                                        <label>Variabele kosten per stuk (€): <input type="number" id="vark" value="2"></label>
+                                        <label>Verkoopprijs (€): <input type="number" id="prijs" value="8"></label>
+                                        <button onclick="berekenBreakEven()">Bereken</button>
+                                    </div>
+                                    <div id="resultaat-breakeven" class="resultaat hidden"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="thema">
+                            <h4><i class="fas fa-user"></i> Thema 4: Consumentengedrag</h4>
+                            <ul>
+                                <li>Preferenties & budget</li>
+                                <li>Marginaal nut (MU)</li>
+                                <li>Optimale aankoop</li>
+                            </ul>
+                            <button class="btn-collapse" onclick="toggleOefening(this)">Oefeningen Tonen</button>
+                            <div class="oefeningen hidden">
+                                <div class="oefening">
+                                    <h5>Oefening 4.1</h5>
+                                    <p><strong>Vraag:</strong> Consument heeft €100. Product A kost €5, Product B kost €10. Welke bundel is optimaal?</p>
+                                    <details>
+                                        <summary>Hint Bekijken</summary>
+                                        <p>Je moet de MU/P verhouding gelijk maken voor beide producten.</p>
+                                    </details>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- WEEK 3-4 -->
+                <div class="week-card">
+                    <div class="week-header">
+                        <h3><span class="week-badge">Week 3-4</span> Macro-Economie</h3>
+                    </div>
+                    <div class="week-content">
+                        <div class="thema">
+                            <h4><i class="fas fa-globe"></i> Thema 5: Nationaalinkomen</h4>
+                            <ul>
+                                <li>BNP = C + I + G + (X - M)</li>
+                                <li>Reëel vs. Nominaal BNP</li>
+                                <li>Groei en inflatie</li>
+                            </ul>
+                            <button class="btn-collapse" onclick="toggleOefening(this)">Oefeningen Tonen</button>
+                            <div class="oefeningen hidden">
+                                <div class="oefening calculator-oefening">
+                                    <h5>Oefening 5.1 - Reële Groei Calculator</h5>
+                                    <div class="calc-input">
+                                        <label>Jaar 1 BNP (€ mld): <input type="number" id="bnp1" value="500"></label>
+                                        <label>Jaar 1 Prijspeil: <input type="number" id="prijs1" value="100"></label>
+                                        <label>Jaar 2 BNP (€ mld): <input type="number" id="bnp2" value="550"></label>
+                                        <label>Jaar 2 Prijspeil: <input type="number" id="prijs2" value="110"></label>
+                                        <button onclick="berekenGroei()">Bereken</button>
+                                    </div>
+                                    <div id="resultaat-groei" class="resultaat hidden"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="thema">
+                            <h4><i class="fas fa-building"></i> Thema 6: Overheidsrol</h4>
+                            <ul>
+                                <li>Begrotingstekort/overschot</li>
+                                <li>Belastingsoorten</li>
+                                <li>Macro-economisch beleid</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- WEEK 4-5 -->
+                <div class="week-card">
+                    <div class="week-header">
+                        <h3><span class="week-badge">Week 4-5</span> Arbeidsmarkt & Internationale Handel</h3>
+                    </div>
+                    <div class="week-content">
+                        <div class="thema">
+                            <h4><i class="fas fa-briefcase"></i> Thema 7: Arbeidsmarkt</h4>
+                            <ul>
+                                <li>Arbeidsaanbod & vraag</li>
+                                <li>Werkloosheidstypen</li>
+                                <li>Lonen & productiviteit</li>
+                            </ul>
+                        </div>
+
+                        <div class="thema">
+                            <h4><i class="fas fa-ship"></i> Thema 8: Internationale Handel</h4>
+                            <ul>
+                                <li>Comparatieve voordelen</li>
+                                <li>Impact protectionisme</li>
+                                <li>Wisselkoersen</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- WEEK 5-6 -->
+                <div class="week-card">
+                    <div class="week-header">
+                        <h3><span class="week-badge">Week 5-6</span> Examentraining</h3>
+                    </div>
+                    <div class="week-content">
+                        <p>Echte examenopgaven oefenen:</p>
+                        <ul>
+                            <li>Grafiekinterpretatie (10 min)</li>
+                            <li>Berekeningen (15 min)</li>
+                            <li>Analyseopdracht (20 min)</li>
+                            <li>Essay (25 min)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- OEFENEN SECTIE -->
+    <section id="oefenen" class="oefenen">
+        <div class="container">
+            <h2>Zelf Oefenen</h2>
+            <p class="section-subtitle">Interactieve oefenopgaven met uitwerkingen</p>
+
+            <div class="oefenen-grid">
+                <div class="oefenen-card">
+                    <h3>Elasticiteit Berekenen</h3>
+                    <p>Oefen het berekenen van elasticiteit met verschillende scenario's</p>
+                    <button class="btn btn-secondary" onclick="showModule('elasticiteit')">Open Module</button>
+                </div>
+
+                <div class="oefenen-card">
+                    <h3>Grafiek Tekenen</h3>
+                    <p>Leer vraag- en aanbodgrafieken correct in te tekenen</p>
+                    <button class="btn btn-secondary" onclick="showModule('grafieken')">Open Module</button>
+                </div>
+
+                <div class="oefenen-card">
+                    <h3>Begrippen Flashcards</h3>
+                    <p>50 belangrijkste economische begrippen herhalen</p>
+                    <button class="btn btn-secondary" onclick="showModule('flashcards')">Open Module</button>
+                </div>
+
+                <div class="oefenen-card">
+                    <h3>Examenopgaven</h3>
+                    <p>Oefenen met echte examenopgaven van afgelopen jaren</p>
+                    <button class="btn btn-secondary" onclick="showModule('examen')">Open Module</button>
+                </div>
+            </div>
+
+            <!-- FLASHCARDS MODULE -->
+            <div id="module-flashcards" class="module hidden">
+                <div class="module-header">
+                    <h3>Economische Begrippen</h3>
+                    <button onclick="hideModule('flashcards')" class="close-btn">✕</button>
+                </div>
+                <div class="flashcard-container">
+                    <div class="flashcard" onclick="this.classList.toggle('flipped')">
+                        <div class="flashcard-inner">
+                            <div class="flashcard-front">
+                                <h4>Elasticiteit</h4>
+                            </div>
+                            <div class="flashcard-back">
+                                <p>De mate waarin de vraag reageert op een prijsverandering. Als elasticiteit > 1 = elastisch (veel reactie), < 1 = inelastisch (weinig reactie)</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flashcard" onclick="this.classList.toggle('flipped')">
+                        <div class="flashcard-inner">
+                            <div class="flashcard-front">
+                                <h4>Break-even Point</h4>
+                            </div>
+                            <div class="flashcard-back">
+                                <p>Het punt waarop Totale Opbrengst = Totale Kosten. De winst is nul. Daarboven maakt het bedrijf winst.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flashcard" onclick="this.classList.toggle('flipped')">
+                        <div class="flashcard-inner">
+                            <div class="flashcard-front">
+                                <h4>BNP</h4>
+                            </div>
+                            <div class="flashcard-back">
+                                <p>Bruto Nationaal Product = totale waarde van alle goederen en diensten geproduceerd door een land in een jaar. BNP = C + I + G + (X - M)</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flashcard" onclick="this.classList.toggle('flipped')">
+                        <div class="flashcard-inner">
+                            <div class="flashcard-front">
+                                <h4>Marginaal Nut (MU)</h4>
+                            </div>
+                            <div class="flashcard-back">
+                                <p>De extra bevrediging van een extra eenheid van een goed. Marginaal Nut daalt naarmate je meer consumenteert (dalende marginale baten).</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flashcard" onclick="this.classList.toggle('flipped')">
+                        <div class="flashcard-inner">
+                            <div class="flashcard-front">
+                                <h4>Comparatief Voordeel</h4>
+                            </div>
+                            <div class="flashcard-back">
+                                <p>Een land heeft comparatief voordeel als het een goed kan produceren met lagere opportuniteitskosten dan een ander land. Dit is basis voor internationale handel.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXAMEN TIPS -->
+    <section id="tips" class="tips">
+        <div class="container">
+            <h2>Examen Voorbereiding</h2>
+            <p class="section-subtitle">Handige tips en checklist voor examendag</p>
+
+            <div class="tips-grid">
+                <div class="tips-card">
+                    <div class="tips-icon">
+                        <i class="fas fa-pen-fancy"></i>
+                    </div>
+                    <h3>Formulekaart</h3>
+                    <p>Maak een overzicht van alle belangrijke formules en definities. Dit helpt je examendag.</p>
+                    <details>
+                        <summary>Voorbeeldformules</summary>
+                        <ul>
+                            <li>Elasticiteit = %ΔQ / %ΔP</li>
+                            <li>Break-even = Vaste Kosten / (Prijs - V.K.)</li>
+                            <li>BNP = C + I + G + (X - M)</li>
+                            <li>Reële groei = (Nominale groei - Inflatie) / (1 + Inflatie)</li>
+                        </ul>
+                    </details>
+                </div>
+
+                <div class="tips-card">
+                    <div class="tips-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Grafieken Oefenen</h3>
+                    <p>Zorg dat je alle standaardgrafieken blindelings kunt tekenen: vraag/aanbod, IS/LM, etc.</p>
+                    <ul>
+                        <li>Zet altijd assen labels</li>
+                        <li>Gebruik een liniaal</li>
+                        <li>Duidelijke pijlen voor verschuivingen</li>
+                    </ul>
+                </div>
+
+                <div class="tips-card">
+                    <div class="tips-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <h3>Begrippen Kennen</h3>
+                    <p>Je moet minstens 50 economische begrippen kennen en kunnen toepassen.</p>
+                    <details>
+                        <summary>Top 10 Belangrijkste</summary>
+                        <ol>
+                            <li>Elasticiteit</li>
+                            <li>Break-even</li>
+                            <li>BNP</li>
+                            <li>Inflatie</li>
+                            <li>Werkloosheid</li>
+                            <li>Rente</li>
+                            <li>Comparatief voordeel</li>
+                            <li>Marginaal nut</li>
+                            <li>Evenwichtsprijs</li>
+                            <li>Opportuniteitskosten</li>
+                        </ol>
+                    </details>
+                </div>
+
+                <div class="tips-card">
+                    <div class="tips-icon">
+                        <i class="fas fa-calculator"></i>
+                    </div>
+                    <h3>Berekeningen Trainen</h3>
+                    <p>Schrijf alle stappen op. Deel credits worden gegeven voor methode, niet alleen antwoord.</p>
+                    <ul>
+                        <li>Gebruik twee rekenmachines</li>
+                        <li>Controleer je antwoord</li>
+                        <li>Schrijf eenheden op (€, %)</li>
+                    </ul>
+                </div>
+
+                <div class="tips-card">
+                    <div class="tips-icon">
+                        <i class="fas fa-tasks"></i>
+                    </div>
+                    <h3>Examendag Checklist</h3>
+                    <p>Zorg dat je alles meeneemt en voorbereiding af is</p>
+                    <div class="checklist">
+                        <label><input type="checkbox"> Calculator (×2)</label>
+                        <label><input type="checkbox"> Pen en potlood</label>
+                        <label><input type="checkbox"> Liniaal en geodriehoek</label>
+                        <label><input type="checkbox"> Formulekaart</label>
+                        <label><input type="checkbox"> Uitgerust en ontspannen</label>
+                    </div>
+                </div>
+
+                <div class="tips-card">
+                    <div class="tips-icon">
+                        <i class="fas fa-hourglass-start"></i>
+                    </div>
+                    <h3>Tijdmanagement</h3>
+                    <p>Verdeel je tijd slim over alle opgaven</p>
+                    <ul>
+                        <li>Lees alle vragen eerst door</li>
+                        <li>Begin met gemakkelijke opgaven</li>
+                        <li>Reserveer tijd voor controle</li>
+                        <li>Berekeningen (50%), Grafieken (20%), Essays (30%)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- VEEL GESTELDE VRAGEN -->
+    <section class="faq">
+        <div class="container">
+            <h2>Veelgestelde Vragen</h2>
+
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h3>Hoeveel uren moet ik trainen?</h3>
+                    <details>
+                        <summary>Bekijk Antwoord</summary>
+                        <p>Minimaal 5-6 uur per week gedurende 6 weken voor een grondig voorbereiding. Intensiveert naar 10-15 uur in de laatste 2 weken.</p>
+                    </details>
+                </div>
+
+                <div class="faq-item">
+                    <h3>Welke onderwerpen zijn het belangrijkst?</h3>
+                    <details>
+                        <summary>Bekijk Antwoord</summary>
+                        <p>De meeste punten: Elasticiteit, Break-even, BNP, Nationaalinkomen en Internationaal. Focus 40% op deze thema's.</p>
+                    </details>
+                </div>
+
+                <div class="faq-item">
+                    <h3>Mag ik formules opschrijven?</h3>
+                    <details>
+                        <summary>Bekijk Antwoord</summary>
+                        <p>Dat hangt af van je school. Check met je docent of je een formulekaart mag gebruiken. Beter is het ze uit je hoofd te kennen.</p>
+                    </details>
+                </div>
+
+                <div class="faq-item">
+                    <h3>Hoe lang duurt het examen?</h3>
+                    <details>
+                        <summary>Bekijk Antwoord</summary>
+                        <p>Meestal 3 uur (180 minuten) met ongeveer 50-70 punten. Gemiddeld 2-3 minuten per punt.</p>
+                    </details>
+                </div>
+
+                <div class="faq-item">
+                    <h3>Wat doe ik met moeilijke opgaven?</h3>
+                    <details>
+                        <summary>Bekijk Antwoord</summary>
+                        <p>Sla het even over en kom er later op terug. Begin met vragen waar je zeker van bent. Dat geeft je vertrouwen en punten.</p>
+                    </details>
+                </div>
+
+                <div class="faq-item">
+                    <h3>Hoe scoor ik op essays?</h3>
+                    <details>
+                        <summary>Bekijk Antwoord</summary>
+                        <p>Structuur: Intro (vraag herhalen) → 3 argumenten → Conclusie. Gebruik voorbeelden en citaten. Zorg voor balans (voor en tegen).</p>
+                    </details>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Ondersteuning & Contact</h2>
+            
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <i class="fas fa-envelope"></i>
+                    <h3>Email</h3>
+                    <p><a href="mailto:info@econexam.nl">info@econexam.nl</a></p>
+                </div>
+
+                <div class="contact-card">
+                    <i class="fas fa-phone"></i>
+                    <h3>Telefonisch</h3>
+                    <p><a href="tel:+31612345678">+31 (0) 6 12 34 56 78</a></p>
+                </div>
+
+                <div class="contact-card">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h3>Locatie</h3>
+                    <p>Amsterdam, Nederland</p>
+                </div>
+            </div>
+
+            <form class="contact-form">
+                <input type="text" placeholder="Jouw naam" required>
+                <input type="email" placeholder="Jouw email" required>
+                <textarea placeholder="Jouw vraag..." required></textarea>
+                <button type="submit" class="btn btn-primary">Verzend</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 EconExam - Examentraining Algemene Economie HAVO 5</p>
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#programma">Programma</a>
+                <a href="#tips">Tips</a>
+                <a href="#">Privacy</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
